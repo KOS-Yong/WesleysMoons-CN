@@ -3,6 +3,7 @@
 《Lethal Company》**Magic_Wesley-Wesleys_Moons（Wesley's Moons）** 的简体中文语言扩展，提供物品名称、模组配置面板、星球与剧情内容、录像带/录音字幕。
 
 > **测试说明**：本汉化由AI补全生成，目前处于测试阶段，后续持续更新。交流 QQ 群：**1135347402**。
+> **源码仓库**：<https://github.com/KOS-Yong/WesleysMoons-CN>
 
 > **前置依赖**：**BepInExPack 5.4.2100**、**Aueser-LC_Chinese_Project 3.4.1**、**AinaVT-LethalConfig 1.4.6**。使用 Thunderstore / r2modman 类管理器安装时会自动解析这些前置；手动安装时请先安装对应版本。**Wesley's Moons 本体不再列为 Thunderstore 前置**，请自行安装 Wesley's Moons 及其所需依赖。
 

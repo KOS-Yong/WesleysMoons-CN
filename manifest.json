@@ -1,7 +1,7 @@
 {
   "name": "WesleysMoons_CN",
-  "version_number": "0.0.5",
-  "website_url": "",
+  "version_number": "0.0.6",
+  "website_url": "https://github.com/KOS-Yong/WesleysMoons-CN",
   "description": "为 Wesley's Moons 提供简体中文本地化：物品名称、模组配置面板、星球信息、剧情日志以及录影带/录音字幕。",
   "dependencies": [
     "BepInEx-BepInExPack-5.4.2100",
