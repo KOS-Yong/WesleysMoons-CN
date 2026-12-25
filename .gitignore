@@ -1,0 +1,15 @@
+# 发布压缩包
+*.zip
+
+# 调试与临时文件
+*.wav
+*.srt
+*.csv
+*.bak
+*.log
+Thumbs.db
+.DS_Store
+
+# 本地编辑器/运行缓存
+.idea/
+.vscode/
