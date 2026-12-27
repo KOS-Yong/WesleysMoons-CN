@@ -2,7 +2,7 @@
 
 《Lethal Company》**Magic_Wesley-Wesleys_Moons（Wesley's Moons）** 的简体中文语言扩展，提供物品名称、模组配置面板、星球与剧情内容、录像带/录音字幕。
 
-> **测试说明**：本汉化由AI补全生成，目前处于测试阶段，后续持续更新。交流 QQ 群：**1135347402**。
+> **测试说明**：本汉化由 AI 生成并经人工校正，目前处于测试阶段，后续持续更新。交流 QQ 群：**1135347402**。
 > **源码仓库**：<https://github.com/KOS-Yong/WesleysMoons-CN>
 
 > **前置依赖**：**BepInExPack 5.4.2100**、**Magic_Wesley-Wesleys_Moons 7.0.18**、**Aueser-LC_Chinese_Project 3.4.1**、**AinaVT-LethalConfig 1.4.6**。使用 Thunderstore / r2modman 类管理器安装时会自动解析这些前置（含 Wesley's Moons 本体及其依赖链）；手动安装时请先安装对应版本。
@@ -19,6 +19,7 @@
   - `V81CassetteSubtitles`：录影带与录音字幕显示；字幕位置与字号相关设置集成在 LethalConfig 的 `WesleysMoons_CN` 配置面板中（水平偏移、底边距、文本区域宽度、文本区域高度、字幕字号）；飞船回到轨道时自动结束并清空当前录影带字幕会话，避免残留到下一局。
   - `V81QuestTapeTerminalEnglish`：剧情录像带与录音机在终端售卖列表中保留原英文名，避免影响售卖命令匹配。
   - `V81DepositDeskGuard`：Wesley 星球公司收购柜台缺少 `CompanyMood` 时的空引用防护。
+  - `V81MoonCatalogueSegments`：终端星球目录按 Wesley's Moons 星球与原版星球分段显示。
 
 
 ## 配置说明
@@ -26,6 +27,7 @@
 - 主汉化配置 `BepInEx/config/Aueser.LCChineseProject.cfg` 已启用自定义本地化与正则，`MaxRegexRules = 4096`；当前整合包加载的正则规则约 2050 条，保留后续补全余量。
 - 在 LethalConfig 的 `WesleysMoons_CN` 面板中可调整字幕位置、宽度、高度与字幕字号（对应配置文件 `V81.CassetteCaptions.cfg`，字号范围 12–72，当前 32，修改后立即生效），并可在 `[字幕位置]` 勾选 `显示字幕预览` 显示“这是一条测试字幕”来辅助排版；诊断开关默认关闭，正常游玩不会额外生成音频导出文件。
 - `[字幕内容] 屏蔽违禁词`（`V81.CassetteCaptions.cfg`）默认关闭，仅影响字幕显示，不改写字幕库原文；该开关与字幕字号、位置一样归属本模组自己的配置，不写入前置模组配置。
+- `[星球分类] 启用星球分类`（`local.v81.mooncataloguesegments.cfg`）默认开启，控制终端星球目录是否按两段显示；关闭后保持游戏原有顺序与显示，不插入分组标题。
 - `custom-localization` 下的 `.cfg` 统一平铺存放，不再建分类子文件夹；各分类对应 `wesley-<分类>.cfg`（物品、敌人、扫描节点、交互提示、HUD 提示、导航、环境文本、加工台、剧情字幕、配置面板、动态兜底）。前置汉化递归读取该目录下所有 `.cfg`，后续补全规则直接追加到对应命名的 cfg 末尾。
 
 ## 安装方法
