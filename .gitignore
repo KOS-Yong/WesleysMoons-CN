@@ -13,3 +13,7 @@ Thumbs.db
 # 本地编辑器/运行缓存
 .idea/
 .vscode/
+
+# .NET 编译产物
+bin/
+obj/
